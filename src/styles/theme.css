@@ -1,81 +1,90 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  --font-size: 18px;
-  --background: #F8F3E1;
-  --foreground: oklch(0.145 0 0);
-  --card: #E3DBBB;
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: #41431B;
-  --primary-foreground: oklch(1 0 0);
-  --secondary: oklch(0.95 0.0058 264.53);
-  --secondary-foreground: #030213;
-  --muted: #ececf0;
-  --muted-foreground: #717182;
-  --accent: #41431B;
-  --accent-foreground: #030213;
-  --destructive: #d4183d;
+  --font-size: 16px;
+  /* 1950s Railroad Paper Palette */
+  --background: #F5E6D3;
+  --foreground: #2B1F1B;
+  --card: #E8D7C3;
+  --card-foreground: #2B1F1B;
+  --popover: #FFF8F0;
+  --popover-foreground: #2B1F1B;
+  
+  /* Railroad Brand Colors */
+  --primary: #8B4513;
+  --primary-foreground: #FFF8F0;
+  --secondary: #D2691E;
+  --secondary-foreground: #FFF8F0;
+  --muted: #C9B9AD;
+  --muted-foreground: #5A4A42;
+  --accent: #A0522D;
+  --accent-foreground: #FFF8F0;
+  --destructive: #C41E3A;
   --destructive-foreground: #ffffff;
-  --border: rgba(0, 0, 0, 0.1);
+  --border: rgba(43, 31, 27, 0.15);
   --input: transparent;
-  --input-background: #f3f3f5;
-  --switch-background: #cbced4;
+  --input-background: #F0E3D0;
+  --switch-background: #C9B9AD;
   --font-weight-medium: 500;
   --font-weight-normal: 400;
-  --ring: oklch(0.708 0 0);
-  --chart-1: oklch(0.646 0.222 41.116);
-  --chart-2: oklch(0.6 0.118 184.704);
-  --chart-3: oklch(0.398 0.07 227.392);
-  --chart-4: oklch(0.828 0.189 84.429);
-  --chart-5: oklch(0.769 0.188 70.08);
-  --radius: 0.625rem;
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: #F8F3E1;
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
+  --ring: #8B4513;
+  --chart-1: #C41E3A;
+  --chart-2: #8B4513;
+  --chart-3: #D2691E;
+  --chart-4: #A0522D;
+  --chart-5: #704214;
+  --radius: 0.25rem;
+  --sidebar: #EBE0D0;
+  --sidebar-foreground: #2B1F1B;
+  --sidebar-primary: #8B4513;
+  --sidebar-primary-foreground: #FFF8F0;
+  --sidebar-accent: #D2691E;
+  --sidebar-accent-foreground: #FFF8F0;
+  --sidebar-border: #D4C4B0;
+  --sidebar-ring: #8B4513;
+  
+  /* Paper texture shadow */
+  --paper-shadow: 0 1px 3px rgba(43, 31, 27, 0.1), 0 2px 6px rgba(43, 31, 27, 0.08);
+  --paper-shadow-lg: 0 4px 12px rgba(43, 31, 27, 0.15), 0 8px 16px rgba(43, 31, 27, 0.1);
 }
 
 .dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.145 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.145 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.985 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.396 0.141 25.723);
-  --destructive-foreground: oklch(0.637 0.237 25.331);
-  --border: oklch(0.269 0 0);
-  --input: oklch(0.269 0 0);
-  --ring: oklch(0.439 0 0);
+  --background: #1A1410;
+  --foreground: #F5E6D3;
+  --card: #2B1F1B;
+  --card-foreground: #F5E6D3;
+  --popover: #2B1F1B;
+  --popover-foreground: #F5E6D3;
+  --primary: #D2A679;
+  --primary-foreground: #1A1410;
+  --secondary: #E8B897;
+  --secondary-foreground: #1A1410;
+  --muted: #5A4A42;
+  --muted-foreground: #C9B9AD;
+  --accent: #D2A679;
+  --accent-foreground: #1A1410;
+  --destructive: #E63946;
+  --destructive-foreground: #1A1410;
+  --border: rgba(245, 230, 211, 0.15);
+  --input: #2B1F1B;
+  --ring: #D2A679;
   --font-weight-medium: 500;
   --font-weight-normal: 400;
-  --chart-1: oklch(0.488 0.243 264.376);
-  --chart-2: oklch(0.696 0.17 162.48);
-  --chart-3: oklch(0.769 0.188 70.08);
-  --chart-4: oklch(0.627 0.265 303.9);
-  --chart-5: oklch(0.645 0.246 16.439);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(0.269 0 0);
-  --sidebar-ring: oklch(0.439 0 0);
+  --chart-1: #E63946;
+  --chart-2: #D2A679;
+  --chart-3: #E8B897;
+  --chart-4: #C4956B;
+  --chart-5: #B08559;
+  --sidebar: #2B1F1B;
+  --sidebar-foreground: #F5E6D3;
+  --sidebar-primary: #D2A679;
+  --sidebar-primary-foreground: #1A1410;
+  --sidebar-accent: #E8B897;
+  --sidebar-accent-foreground: #1A1410;
+  --sidebar-border: #3A2F27;
+  --sidebar-ring: #D2A679;
+  --paper-shadow: 0 1px 3px rgba(0, 0, 0, 0.3), 0 2px 6px rgba(0, 0, 0, 0.2);
+  --paper-shadow-lg: 0 4px 12px rgba(0, 0, 0, 0.4), 0 8px 16px rgba(0, 0, 0, 0.3);
 }
 
 @theme inline {
@@ -105,10 +114,10 @@
   --color-chart-3: var(--chart-3);
   --color-chart-4: var(--chart-4);
   --color-chart-5: var(--chart-5);
-  --radius-sm: calc(var(--radius) - 4px);
-  --radius-md: calc(var(--radius) - 2px);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) + 4px);
+  --radius-sm: 0.125rem;
+  --radius-md: 0.25rem;
+  --radius-lg: 0.375rem;
+  --radius-xl: 0.5rem;
   --color-sidebar: var(--sidebar);
   --color-sidebar-foreground: var(--sidebar-foreground);
   --color-sidebar-primary: var(--sidebar-primary);
@@ -126,56 +135,185 @@
 
   body {
     @apply bg-background text-foreground;
+    background-image: 
+      repeating-linear-gradient(
+        90deg,
+        transparent,
+        transparent 2px,
+        rgba(43, 31, 27, 0.02) 2px,
+        rgba(43, 31, 27, 0.02) 4px
+      );
   }
-
-  /**
-  * Default typography styles for HTML elements (h1-h4, p, label, button, input).
-  * These are in @layer base, so Tailwind utility classes (like text-sm, text-lg) automatically override them.
-  */
 
   html {
     font-size: var(--font-size);
   }
 
   h1 {
-    font-size: var(--text-2xl);
+    font-size: 1.75rem;
     font-weight: var(--font-weight-medium);
-    line-height: 1.5;
+    line-height: 1.4;
+    letter-spacing: 0.05em;
   }
 
   h2 {
-    font-size: var(--text-xl);
+    font-size: 1.5rem;
     font-weight: var(--font-weight-medium);
-    line-height: 1.5;
+    line-height: 1.4;
+    letter-spacing: 0.03em;
   }
 
   h3 {
-    font-size: var(--text-lg);
+    font-size: 1.25rem;
     font-weight: var(--font-weight-medium);
-    line-height: 1.5;
+    line-height: 1.4;
   }
 
   h4 {
-    font-size: var(--text-base);
+    font-size: 1.1rem;
     font-weight: var(--font-weight-medium);
-    line-height: 1.5;
+    line-height: 1.4;
   }
 
   label {
-    font-size: var(--text-base);
+    font-size: 0.95rem;
     font-weight: var(--font-weight-medium);
     line-height: 1.5;
   }
 
   button {
-    font-size: var(--text-base);
+    font-size: 0.95rem;
     font-weight: var(--font-weight-medium);
     line-height: 1.5;
   }
 
   input {
-    font-size: var(--text-base);
+    font-size: 0.95rem;
     font-weight: var(--font-weight-normal);
     line-height: 1.5;
+  }
+
+  /* Paper card styling */
+  [class*="card"] {
+    background: linear-gradient(135deg, var(--card) 0%, var(--card) 100%);
+    box-shadow: var(--paper-shadow);
+    border: 1px solid var(--border);
+    position: relative;
+  }
+
+  /* Subtle texture overlay */
+  [class*="card"]::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: 
+      repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 1px,
+        rgba(43, 31, 27, 0.01) 1px,
+        rgba(43, 31, 27, 0.01) 2px
+      );
+    pointer-events: none;
+    border-radius: inherit;
+  }
+}
+
+@layer components {
+  /* Vintage button styling */
+  .btn-vintage {
+    @apply relative px-4 py-2 font-medium text-sm transition-all;
+    background: linear-gradient(135deg, var(--primary) 0%, #704214 100%);
+    color: var(--primary-foreground);
+    border: 2px solid #5A3B2E;
+    box-shadow: 
+      0 4px 0 #5A3B2E,
+      inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  }
+
+  .btn-vintage:hover {
+    transform: translateY(-2px);
+    box-shadow: 
+      0 6px 0 #5A3B2E,
+      inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  }
+
+  .btn-vintage:active {
+    transform: translateY(4px);
+    box-shadow: 
+      0 0 0 #5A3B2E,
+      inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  }
+
+  /* Railroad divider line */
+  .rail-divider {
+    @apply relative my-4;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--primary) 20%, var(--primary) 80%, transparent);
+    position: relative;
+  }
+
+  .rail-divider::before {
+    content: '';
+    position: absolute;
+    inset: -2px 0;
+    background-image: repeating-linear-gradient(
+      90deg,
+      var(--primary),
+      var(--primary) 8px,
+      transparent 8px,
+      transparent 16px
+    );
+    opacity: 0.3;
+  }
+
+  /* Paper texture box */
+  .paper-box {
+    @apply rounded-none border border-border;
+    background: linear-gradient(135deg, var(--card) 0%, var(--card) 100%);
+    box-shadow: var(--paper-shadow);
+    padding: 1.25rem;
+  }
+
+  .paper-box.lg {
+    @apply p-6;
+    box-shadow: var(--paper-shadow-lg);
+  }
+
+  /* Analog clock style indicator */
+  .analog-indicator {
+    @apply relative w-full h-20 rounded-full border-4 border-primary/30;
+    background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.3), transparent);
+  }
+
+  /* Responsive text adjustment */
+  @media (max-width: 640px) {
+    h1 {
+      font-size: 1.5rem;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+    }
+
+    h3 {
+      font-size: 1.1rem;
+    }
+
+    h4 {
+      font-size: 1rem;
+    }
+
+    .btn-vintage {
+      @apply px-3 py-2 text-xs;
+    }
+
+    .paper-box {
+      @apply p-3;
+    }
+
+    .paper-box.lg {
+      @apply p-4;
+    }
   }
 }
